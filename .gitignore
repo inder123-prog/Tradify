@@ -1,3 +1,22 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+node_modules/
+.next/
+out/
+dist/
+coverage/
+npm-debug.log*
+
+.DS_Store
+data/
+chroma/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
